@@ -1,6 +1,6 @@
 ---
-title: "Tree-independence number of P_5-free graphs with no large bicliques"
-display_title: "Tree-independence number of $P_5$-free graphs with no large bicliques"
+title: "Tree-independence number of P_5-free graphs with no large induced bicliques"
+display_title: "Tree-independence number of $P_5$-free graphs with no large induced bicliques"
 authors:
   - Václav Blažej
   - J. Pascal Gollin

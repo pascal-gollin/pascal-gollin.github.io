@@ -8,6 +8,7 @@ authors:
   - Kevin Hendrey
   - Tony Huynh
   - Caleb McFarland
+  - Sang-il Oum
   - Marek Sokołowski
   - Sebastian Wiederrecht
   - Paul Wollan

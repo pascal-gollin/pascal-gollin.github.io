@@ -1,6 +1,6 @@
 ---
-title: "On {k}-Roman graphs"
-display_title: 'On $\\{k\\}$-Roman graphs'
+title: "On the complexity of recognizing ${k}$-Roman graphs"
+display_title: 'On the complexity of recognizing $\\{k\\}$-Roman graphs'
 authors:
   - Kenny Bešter Štorgel
   - Nina Chiarelli
@@ -10,15 +10,15 @@ authors:
   - Valeria Leoni
   - Martin Milanič
 date: 2025-11-07
-doi: 
+doi: 10.1016/j.dam.2026.12.016
 arXiv: "2511.05674"
 MR: 
 url: 
-publicationDate: 
-journal: 
-volume: 
-issue: 
-pages: 
+publicationDate: 2027-03-15
+journal: Discrete Applied Mathematics 
+volume: 399
+issue: LAGOS 2025 Special Issue
+pages: 300-308
 conferenceToggle: true
 conference: LAGOS 2025
 conferenceLine: Extended abstract published in
