@@ -12,7 +12,7 @@ authors:
 date: 2025-11-07
 doi: 10.1016/j.dam.2026.12.016
 arXiv: "2511.05674"
-MR: 
+MR: 5171029
 url: 
 publicationDate: 2027-03-15
 journal: Discrete Applied Mathematics 

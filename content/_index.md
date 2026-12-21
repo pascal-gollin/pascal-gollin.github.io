@@ -4,6 +4,7 @@ description: "This is my website."
 nameLast: Gollin
 nameFirst: Jochen Pascal
 nickName: Pascal
+img: pascal-face.png
 email: pascal.gollin@famnit.upr.si
 website: https://www.pascal-gollin.github.io
 affiliation: FAMNIT, University of Primorska

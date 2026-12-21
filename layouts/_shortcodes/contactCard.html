@@ -2,7 +2,11 @@
 <center>
 <div class="business-card">
     <div class="card-image">
-        <img src="images/pascal-face.png" alt="Profile Picture">
+        {{ $img := .Page.Params.img | default "blank-face.png" }}
+        {{ if not (fileExists (printf "static/images/%s" $img)) }}
+            {{ $img = "blank-face.png" }}
+        {{ end }}
+        <img src="/images/{{ $img }}" alt="Profile Picture">
     </div>
 
     <div class="card-info">
