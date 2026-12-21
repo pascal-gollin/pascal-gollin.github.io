@@ -6,27 +6,45 @@
     </div>
 
     <div class="card-info">
-        <h2 style="text-align: center;">Jochen Pascal Gollin</h2>
-        <p>FAMNIT, University of Primorska<br>
-            Glagoljaška ulica 8<br>
-            6000 Koper, Slovenia</p>
-        <p>Office: II-14, Galeb (Kettejeva ulica 1)</p>
-        <p>Email: <a href="mailto:pascal.gollin@famnit.upr.si">pascal.gollin@famnit.upr.si</a></p>
+        <h2 style="text-align: center;">{{.Page.Params.nameFirst }} {{.Page.Params.nameLast }}</h2>
+        <p>{{.Page.Params.affiliation}}<br>
+            {{.Page.Params.address1}}<br>
+            {{.Page.Params.address2}}</p>
+        <p>Office: {{.Page.Params.office}}</p>
+        <p>Email: <a href="mailto:{{.Page.Params.email}}">{{.Page.Params.email}}</a></p>
         <p><div style="font-size: 24px;"><center>
-            {{- partial "extlink.html" (dict
-                "href" "https://scholar.google.com/citations?user=IltCoeMAAAAJ&hl=en&oi=ao"
-                "content" "<img src=\"/images/logo-googlescholar.svg\" alt=\"Google Scholar\" class=\"logo-inline\">"
-            ) -}}
-            &nbsp;&nbsp;
-            {{- partial "extlink.html" (dict
-                "href" "https://orcid.org/0000-0003-2095-7101"
+            {{ with .Page.Params.googlescholar }}
+                &nbsp;
+                {{- partial "extlink.html" (dict
+                    "href" (printf "https://scholar.google.com/citations?user=%s" .)
+                    "content" "<img src=\"/images/logo-googlescholar.svg\" alt=\"Google Scholar\" class=\"logo-inline\">"
+                ) -}}
+                &nbsp;
+            {{ end }}
+            {{ with .Page.Params.orcid }}
+                &nbsp;
+                {{- partial "extlink.html" (dict
+                    "href" (printf "https://orcid.org/%s" .)
                 "content" "<img src=\"/images/logo-orcid.svg\" alt=\"OrcID\" class=\"logo-inline\">"
-            ) -}}
-            &nbsp;&nbsp;
-            {{- partial "extlink.html" (dict
-                "href" "https://arxiv.org/a/gollin_j_1.html"
+                ) -}}
+                &nbsp;
+            {{ end }}
+            {{ with .Page.Params.arxiv }}
+                &nbsp;
+                {{- partial "extlink.html" (dict
+                    "href" (printf "https://arxiv.org/a/%s.html" .)
                 "content" "<img src=\"/images/logo-arxiv2.svg\" alt=\"arXiv\" class=\"logo-inline\">"
-            ) -}}
+                ) -}}
+                &nbsp;
+            {{ end }}
+            {{ with .Page.Params.dblp }}
+                &nbsp;
+                {{- partial "extlink.html" (dict
+                    "href" (printf "https://dblp.org/pid/%s.html" .)
+                "content" "<img src=\"/images/dblp.icon.192x192.png\" alt=\"dblp\" class=\"logo-inline\">"
+                ) -}}
+                &nbsp;
+            {{ end }}
         </center></div></p>
     </div>
 </div>

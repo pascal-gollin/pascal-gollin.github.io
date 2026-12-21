@@ -1,6 +1,20 @@
 ---
 title: "Pascal Gollin"
 description: "This is my website."
+nameLast: Gollin
+nameFirst: Jochen Pascal
+nickName: Pascal
+email: pascal.gollin@famnit.upr.si
+website: https://www.pascal-gollin.github.io
+affiliation: FAMNIT, University of Primorska
+address1: Glagoljaška ulica 8
+address2: 6000 Koper, Slovenia
+office: II-14, Galeb (Kettejeva ulica 1)
+googlescholar: IltCoeMAAAAJ
+orcid: 0000-0003-2095-7101
+arxiv: gollin_j_1
+dblp: 190/9702
+lastUpdate: 2026-04-20
 ---
 
 {{< contactCard >}}
